@@ -1,7 +1,7 @@
 export const profile = {
   name: "Jeffrey Irukeh",
   fullName: "Jeffrey Ajiri Irukeh",
-  role: "Front-End Engineer",
+  role: "Full-Stack Web3 Engineer",
   location: "Lagos, Nigeria",
   timezone: "Africa/Lagos",
   email: "jirukeh@gmail.com",
@@ -50,15 +50,15 @@ export const experience: Experience[] = [
     summary:
       "Building the interface layer for Web3 RPC infrastructure — turning raw node telemetry into a dashboard teams can act on.",
     highlights: [
-      "Engineered a real-time RPC monitoring dashboard surfacing latency, uptime and error-rate analytics.",
-      "Integrated REST APIs and Web3 RPC endpoints, and visualised performance metrics through interactive charts.",
-      "Designed client-side state and data-fetching flows with Zustand and React Query for responsive, organised updates.",
-      "Worked closely with backend engineers to align API contracts and blockchain data synchronisation.",
+      "Engineered a Web3 RPC monitoring dashboard with Next.js, TypeScript and Tailwind CSS for real-time blockchain performance insights.",
+      "Integrated REST APIs and Web3 RPC endpoints to retrieve and display network latency, uptime and error-rate metrics.",
+      "Implemented Zustand and React Query for application state management and efficient data fetching.",
+      "Collaborated with backend developers to improve API communication and synchronise blockchain data across components.",
     ],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Zustand", "React Query", "Web3 RPC"],
   },
   {
-    company: "Blackpride Holdings",
+    company: "9Stack Holdings",
     role: "Frontend Developer / Project Coordinator",
     period: "Apr 2024 — Aug 2025",
     location: "Lagos",
@@ -202,13 +202,24 @@ export const projects: Project[] = [
     demo: "https://gamehub-alpha-jet.vercel.app/",
   },
   {
-    slug: "quardmarket",
-    title: "Quardmarket",
+    slug: "blockwatch",
+    title: "Blockwatch",
+    tagline: "Full-stack Web3 RPC services",
+    description:
+      "Built Node.js backend functionality for RPC-related services, integrated blockchain connectivity with Web3.js and connected the frontend and backend with ethers.js — working alongside frontend and smart-contract developers.",
+    category: "Web3 · Full-stack",
+    techStack: ["Node.js", "Web3.js", "ethers.js", "Next.js", "TypeScript"],
+    demo: "https://blockwatch.dev/",
+  },
+  {
+    slug: "quadmarket",
+    title: "Quadmarket",
     tagline: "Decentralised marketplace DApp",
     description:
-      "Frontend for a decentralised application — built the components and wired them to smart contracts with ethers.js alongside the contract developers.",
+      "Frontend for a decentralised application — built the components, wired them to smart contracts with ethers.js, and reviewed contract interactions with the contract developers to keep the UI aligned with on-chain behaviour.",
     category: "Web3 · DApp",
     techStack: ["React", "ethers.js", "Smart Contracts"],
+    demo: "http://dev.quadmarket.xyz/",
   },
   {
     slug: "news-digest",
@@ -218,6 +229,15 @@ export const projects: Project[] = [
       "Dashboard for an AI-powered news digest that curates summaries and delivers them to subscribers automatically — no manual email sends.",
     category: "AI · Dashboard",
     techStack: ["React", "Dashboard", "Automation"],
+  },
+  {
+    slug: "jacinthforge-lms",
+    title: "JacinthForge LMS",
+    tagline: "Learning management system",
+    description:
+      "Instructor dashboard components, login flows and responsive layouts for a learning management system — built with accessibility and cross-device usability in mind.",
+    category: "EdTech · Dashboard",
+    techStack: ["React", "TypeScript", "Tailwind CSS"],
   },
 ];
 
@@ -239,7 +259,7 @@ export const skillGroups = [
   },
   {
     title: "Backend",
-    blurb: "Enough of the server to own a feature end-to-end.",
+    blurb: "Services, APIs and data that own a feature end-to-end.",
     icon: "database" as const,
     items: ["Node.js", "Express.js", "NestJS", "SQL", "Firebase", "Appwrite", "Auth0"],
   },
@@ -247,7 +267,7 @@ export const skillGroups = [
     title: "Web3",
     blurb: "Connecting interfaces to chains, contracts and RPC nodes.",
     icon: "box" as const,
-    items: ["ethers.js", "Smart-contract integration", "Web3 RPC", "DApps"],
+    items: ["ethers.js", "Web3.js", "Smart-contract integration", "Web3 RPC", "DApps"],
   },
   {
     title: "Quality & Delivery",

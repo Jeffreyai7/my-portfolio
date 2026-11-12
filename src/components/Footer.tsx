@@ -12,7 +12,7 @@ export const Footer = () => (
             Jeffrey <em className="text-accent">Irukeh</em>
           </p>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            Front-end engineer building fast, accessible products for the web and Web3.
+            Full-stack Web3 engineer building maintainable products for the web and the chain.
           </p>
         </div>
         <nav aria-label="Footer">

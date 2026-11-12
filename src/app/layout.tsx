@@ -25,16 +25,17 @@ const display = Instrument_Serif({
   display: "swap",
 });
 
-const title = "Jeffrey Irukeh — Front-End Engineer";
+const title = "Jeffrey Irukeh — Full-Stack Web3 Engineer";
 const description =
-  "Front-end engineer in Lagos building fast, accessible web products with React, Next.js and TypeScript — from polished interfaces to APIs and Web3 integrations.";
+  "Full-stack Web3 engineer in Lagos building web applications across frontend interfaces, Node.js backend services and blockchain integrations with React, Next.js, TypeScript and ethers.js.";
 
 export const metadata: Metadata = {
   title: { default: title, template: "%s — Jeffrey Irukeh" },
   description,
   keywords: [
     "Jeffrey Irukeh",
-    "Front-End Engineer",
+    "Full-Stack Web3 Engineer",
+    "Full-Stack Developer",
     "React Developer",
     "Next.js",
     "TypeScript",

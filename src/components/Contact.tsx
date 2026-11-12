@@ -59,7 +59,7 @@ export default function ContactSection() {
             Let&rsquo;s build something <em className="text-accent">worth using.</em>
           </h2>
           <p className="mt-6 max-w-md text-[16px] leading-relaxed text-muted-foreground">
-            Hiring for a front-end or Web3 role, or need a product built properly?
+            Hiring for a full-stack or Web3 role, or need a product built properly?
             Tell me what you&rsquo;re working on.
           </p>
 

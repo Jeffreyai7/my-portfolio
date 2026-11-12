@@ -78,10 +78,10 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.55, ease }}
               className="mt-8 max-w-[540px] text-[17px] leading-relaxed text-muted-foreground text-pretty"
             >
-              I&rsquo;m <span className="text-foreground">Jeffrey Irukeh</span>, a front-end
-              engineer turning product ideas into fast, accessible React &amp; Next.js
-              applications — and wiring them to REST APIs, real-time data and smart
-              contracts. Currently building Web3 infrastructure tooling at{" "}
+              I&rsquo;m <span className="text-foreground">Jeffrey Irukeh</span>, a full-stack
+              Web3 engineer building across React &amp; Next.js interfaces, Node.js
+              services and blockchain integrations — connecting apps to REST APIs, RPC
+              endpoints and smart contracts. Currently building Web3 infrastructure tooling at{" "}
               <span className="text-foreground">Falpine</span>.
             </motion.p>
 

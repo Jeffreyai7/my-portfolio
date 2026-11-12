@@ -19,7 +19,7 @@ export default function Skills() {
               A toolkit built for <em className="text-accent">shipping</em>
             </>
           }
-          intro="Front-end depth, with enough backend and Web3 range to own a feature from the database call to the last pixel."
+          intro="Full-stack range across interfaces, Node.js services and Web3 integrations — enough to own a feature from the database call to the last pixel."
         />
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
