@@ -5,7 +5,7 @@ export const profile = {
   location: "Lagos, Nigeria",
   timezone: "Africa/Lagos",
   email: "jirukeh@gmail.com",
-  cv: "https://drive.google.com/file/d/1T__rllYelOgiHvjXtohJDf_XreRL0ZXW/view",
+  cv: "https://drive.google.com/file/d/1mO9XmE6PPKqSksDPPMRnnUgYMbrk7w_T/view?usp=drive_link",
   formspree: "https://formspree.io/f/mdkdlaqk",
   socials: [
     { label: "GitHub", href: "https://github.com/Jeffreyai7", handle: "Jeffreyai7" },
